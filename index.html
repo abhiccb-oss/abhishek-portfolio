@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Abhishek Singh — TY B.Sc Computer Science student at Bhavan's College, Mumbai.">
+  <title>Abhishek Singh — Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">Abhishek Singh</a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+      <label for="menu-toggle" class="menu-btn" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#student-corner">Student Corner</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <!-- To use your own photo, replace this div with:
+             <img src="images/abhishek.jpg" alt="Photo of Abhishek Singh" class="hero-photo"> -->
+        <div class="hero-photo hero-avatar" role="img" aria-label="Abhishek Singh monogram avatar">
+          <span>AS</span>
+        </div>
+
+        <p class="hero-badge">TY B.Sc Computer Science &bull; Bhavan's College</p>
+        <h1>Hi, I'm Abhishek Singh</h1>
+        <p class="hero-subtitle">
+          A Computer Science student, former Software Designer, and active Rotaract member
+          building technology and leading community initiatives in Mumbai.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn">Get In Touch</a>
+          <a href="#experience" class="btn btn-outline">View Experience</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <p class="about-text">
+          I'm a third-year B.Sc Computer Science (TYCS) student at Bhavan's College, Andheri East,
+          Mumbai (GPA: 8.4). Alongside my academics, I've contributed as a Software Designer at the
+          Teach Us app and actively lead teams and drives with the Rotaract Club of Bhavan's College.
+          I enjoy solving practical problems, managing projects, and contributing to communities so
+          they grow stronger together.
+        </p>
+
+        <div class="objective-box">
+          <h3>Objective</h3>
+          <p>
+            To take on community and technology roles — including initiatives like SPT-TBI — where I
+            can apply my problem-solving, communication, and leadership skills to help the community
+            grow for the better.
+          </p>
+        </div>
+
+        <h3>Skills</h3>
+        <ul class="skills-list">
+          <li>Technical Expertise</li>
+          <li>Software Design</li>
+          <li>Project Management</li>
+          <li>Problem Solving</li>
+          <li>Communication</li>
+          <li>Leadership &amp; Teamwork</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE & LEADERSHIP ============ -->
+    <section id="experience" class="experience">
+      <div class="container">
+        <h2>Experience &amp; Leadership</h2>
+        <p class="section-intro">Roles, internships, and community initiatives I've contributed to.</p>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-year">June 2024 — Present</span>
+            <h3>Rotaract Member</h3>
+            <p class="timeline-org">Rotaract Club of Bhavan's College</p>
+            <ul class="timeline-points">
+              <li>Successfully led multiple teams across various club-related community drives.</li>
+              <li>Collaborated in inter- and intra-college projects with fellow Rotaract members.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-year">August 2025 — December 2025</span>
+            <h3>Software Designer</h3>
+            <p class="timeline-org">Teach Us App</p>
+            <ul class="timeline-points">
+              <li>Worked on software design tasks to support a structured and user-friendly experience for the Teach Us app.</li>
+              <li>Applied project management, communication, and problem-solving skills in a real-world product setting.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <p class="section-intro">Featured technical builds, software design work, and community leadership initiatives.</p>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-thumb thumb-slate" aria-hidden="true">
+              <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="220" fill="#0F172A"/>
+                <circle cx="330" cy="45" r="95" fill="#2563EB" opacity="0.35"/>
+                <circle cx="65" cy="185" r="75" fill="#10B981" opacity="0.22"/>
+                <path d="M200 44 L256 68 V116 C256 150 232 174 200 186 C168 174 144 150 144 116 V68 Z" fill="#1E293B" stroke="#60A5FA" stroke-width="3"/>
+                <path d="M174 114 L193 133 L228 96" fill="none" stroke="#34D399" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span class="project-tag">Cybersecurity &bull; ML</span>
+            <h3>NIDS Enterprise Sentinel</h3>
+            <p>ML-powered Network Intrusion Detection &amp; Deep Packet Inspection console using Random Forest (KDD Cup '99), Scapy live sniffing, Streamlit, Plotly, and automated firewall advisory.</p>
+            <a href="https://github.com/abhiccb-oss/nids-enterprise-sentinel" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb thumb-blue" aria-hidden="true">
+              <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="220" fill="#1E40AF"/>
+                <circle cx="340" cy="40" r="85" fill="#3B82F6" opacity="0.4"/>
+                <circle cx="60" cy="190" r="70" fill="#172554" opacity="0.45"/>
+                <rect x="92" y="132" width="32" height="50" rx="6" fill="#60A5FA"/>
+                <rect x="142" y="96" width="32" height="86" rx="6" fill="#34D399"/>
+                <rect x="192" y="114" width="32" height="68" rx="6" fill="#FBBF24"/>
+                <rect x="242" y="72" width="32" height="110" rx="6" fill="#FFFFFF" opacity="0.92"/>
+                <path d="M108 118 L158 84 L208 100 L258 56" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="258" cy="56" r="5" fill="#34D399"/>
+              </svg>
+            </div>
+            <span class="project-tag">Web App &bull; Analytics</span>
+            <h3>Marks Tracker Pro</h3>
+            <p>Interactive Student Marks Tracker &amp; analytics dashboard built with zero-dependency HTML, CSS, and JS — featuring custom SVG charts, score trends, what-if simulator, and a live JS Methods Lab.</p>
+            <a href="https://abhiccb-oss.github.io/marks-tracker/" target="_blank" rel="noopener noreferrer" class="project-link">Live Demo &rarr;</a>
+            <a href="https://github.com/abhiccb-oss/marks-tracker" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb thumb-blue" aria-hidden="true">
+              <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="220" fill="#2456C4"/>
+                <circle cx="340" cy="40" r="90" fill="#3B6DD9" opacity="0.45"/>
+                <circle cx="60" cy="190" r="70" fill="#1A3E91" opacity="0.5"/>
+                <rect x="110" y="55" width="180" height="110" rx="12" fill="#ffffff" opacity="0.16" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2"/>
+                <rect x="132" y="78" width="84" height="10" rx="5" fill="#ffffff" opacity="0.9"/>
+                <rect x="132" y="100" width="136" height="8" rx="4" fill="#ffffff" opacity="0.55"/>
+                <rect x="132" y="118" width="110" height="8" rx="4" fill="#ffffff" opacity="0.55"/>
+                <rect x="132" y="138" width="60" height="14" rx="7" fill="#ffffff" opacity="0.9"/>
+              </svg>
+            </div>
+            <span class="project-tag">Software Design</span>
+            <h3>Teach Us App</h3>
+            <p>Contributed as a Software Designer (Aug – Dec 2025), focusing on clean software design and structured user flows.</p>
+            <a href="#experience" class="project-link">View Role Details &rarr;</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb thumb-indigo" aria-hidden="true">
+              <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="220" fill="#1E3A8A"/>
+                <circle cx="80" cy="50" r="85" fill="#2563EB" opacity="0.4"/>
+                <circle cx="330" cy="180" r="80" fill="#1D4ED8" opacity="0.45"/>
+                <circle cx="145" cy="108" r="24" fill="#ffffff" opacity="0.9"/>
+                <circle cx="200" cy="86" r="28" fill="#ffffff" opacity="0.95"/>
+                <circle cx="255" cy="108" r="24" fill="#ffffff" opacity="0.9"/>
+                <path d="M105 162 C105 138 185 138 185 162" fill="#ffffff" opacity="0.7"/>
+                <path d="M155 166 C155 132 245 132 245 166" fill="#ffffff" opacity="0.92"/>
+                <path d="M215 162 C215 138 295 138 295 162" fill="#ffffff" opacity="0.7"/>
+              </svg>
+            </div>
+            <span class="project-tag">Leadership</span>
+            <h3>Rotaract Club Drives</h3>
+            <p>Led teams and coordinated inter- and intra-college initiatives with the Rotaract Club of Bhavan's College.</p>
+            <a href="#experience" class="project-link">See Leadership &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="education" class="education">
+      <div class="container">
+        <h2>Education</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-year">TY B.Sc CS &bull; Current</span>
+            <h3>B.Sc in Computer Science</h3>
+            <p class="timeline-org">Bhavan's College, Andheri East, Mumbai</p>
+            <p>Currently pursuing Third Year B.Sc in Computer Science (TYCS) &bull; Reported GPA: <strong>8.4</strong>.</p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-year">High School</span>
+            <h3>Secondary Education</h3>
+            <p class="timeline-org">St. Francis High School, Mumbai</p>
+            <p>Completed schooling in Mumbai, building the foundation for my interest in computer science and teamwork.</p>
+          </article>
+        </div>
+
+        <p class="reference-note">
+          <strong>Reference:</strong> Bhavan's College Placement Cell
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ STUDENT CORNER ============ -->
+    <section id="student-corner" class="student-corner">
+      <div class="container">
+        <h2>Student Corner</h2>
+        <p class="section-intro">Quick study notes and practical takeaways for fellow CS students.</p>
+
+        <div class="corner-grid">
+          <article class="corner-card">
+            <h3>HTML &amp; Page Structure</h3>
+            <p>Semantic tags, clean headings, accessible forms, and structuring a portfolio website properly.</p>
+            <button type="button" class="project-link note-btn" data-note="html">Read Notes &rarr;</button>
+          </article>
+
+          <article class="corner-card">
+            <h3>CSS &amp; Responsive Design</h3>
+            <p>Using Flexbox, spacing, color contrast, and media queries so pages look sharp on mobile and desktop.</p>
+            <button type="button" class="project-link note-btn" data-note="css">Read Notes &rarr;</button>
+          </article>
+
+          <article class="corner-card">
+            <h3>Teamwork &amp; Project Management</h3>
+            <p>Lessons from Rotaract drives and software design work on dividing tasks and communicating clearly.</p>
+            <button type="button" class="project-link note-btn" data-note="pm">Read Notes &rarr;</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact Me</h2>
+        <p class="section-intro">
+          Have a question, internship opportunity, or community collaboration? Reach out directly or send a message below.
+        </p>
+
+        <div class="contact-layout">
+          <aside class="contact-info">
+            <div class="info-item">
+              <span class="info-label">Email</span>
+              <a href="mailto:abhiccb@gmail.com">abhiccb@gmail.com</a>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Phone</span>
+              <a href="tel:+918451860236">+91 8451860236</a>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Location</span>
+              <p>Andheri East, Mumbai, India</p>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Reference</span>
+              <p>Bhavan's College Placement Cell</p>
+            </div>
+          </aside>
+
+          <form class="contact-form" novalidate>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+            <p class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Abhishek Singh. All rights reserved.</p>
+      <div class="social-links">
+        <a href="mailto:abhiccb@gmail.com">Email</a>
+        <a href="tel:+918451860236">Call</a>
+        <!-- Replace # with your actual profile URLs when ready -->
+        <a href="https://github.com/abhiccb-oss" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ NOTES MODAL ============ -->
+  <div class="modal-backdrop" id="note-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close notes">&times;</button>
+      <h3 id="modal-title"></h3>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Optional: uncomment EmailJS below and add your keys in script.js for direct form delivery
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  -->
+  <script src="script.js"></script>
+</body>
+</html>
